@@ -13,9 +13,9 @@ Navigate to the <a href="/index-page">Indices page</a> to see the different Indi
 
 The site also contains dictionaries, created using <a href="https://ontoterminology.com/tedi">TEDI</a> (the ontoTerminology EDItor). These dictionaries are accessible through the <a href="/dictionaries-page">Dictionaries page</a>. The <a href="/processes-dictionary">Legal Processes dictionary</a> defines the legal processes in Classical Athens, the <a href="/bodies-dictionary">Legal Bodies dictionary</a> defines the government actors involved in legal processes, the <a href="/participants-dictionary">Legal Participants dictionary</a> defines the non-government actors involved in legal events, and the <a href="/oratory-dictionary">Oratory Types dictionary</a> defines the types of speeches in the corpus.
 
-The Attic Oratory Database was created by Rachel Milio as a part of the PhD thesis "Semantic Annotation and Attic Oratory" (2024-2027). This PhD is being completed as a part of the <a href="https://talos-ai4ssh.uoc.gr/">TALOS Project</a> at the University of Crete, supervised by Professor Christophe Roche, Dr. Maria Papadopoulou, and Professor Melina Tamiolaki. 
+The Attic Oratory Database was created by Rachel Milio as a part of the PhD thesis "Semantic Annotation and Knowledge Graphs for Classics / Ancient Greek: A Case Study with Attic Oratory" (2024-2027). This PhD is being completed as a part of the <a href="https://talos-ai4ssh.uoc.gr/">TALOS Project</a> at the University of Crete, supervised by Dr. Maria Papadopoulou, with co-advisors Professor Christophe Roche and Professor Melina Tamiolaki. 
 
-We gratefully acknowledge the generous funding of the European Commission under the ERA Chair Project TALOS AI for SSH (Grant agreement ID: 101087269).
+I gratefully acknowledge the generous funding of the European Commission under the ERA Chair Project TALOS AI for SSH (Grant agreement ID: 101087269).
 
 Contact: Rachel Milio, rachel.milio@outlook.com
 
